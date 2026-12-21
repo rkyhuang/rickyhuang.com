@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Hermes · Ricky Huang</title>
+	<meta name="description" content="Hermes is a personal email and calendar assistant built and used by one person.">
+	<link rel="canonical" href="https://rickyhuang.com/hermes/">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+	<meta name="theme-color" content="#2E3B21">
+	<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/young-serif-400.woff2">
+	<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/instrument-sans-400.woff2">
+	<style>
+		:root { --bg: #E7E7D3; --ink: #26301E; --sec: #7E8A52; --acc: #BF4F2D; --deep: #2E3B21; color-scheme: light }
+		@font-face { font-family: 'Young Serif'; font-weight: 400; font-display: swap; src: url(/assets/fonts/young-serif-400.woff2) format('woff2') }
+		@font-face { font-family: 'Instrument Sans'; font-weight: 400; font-display: swap; src: url(/assets/fonts/instrument-sans-400.woff2) format('woff2') }
+		@font-face { font-family: 'Instrument Sans'; font-weight: 600; font-display: swap; src: url(/assets/fonts/instrument-sans-600.woff2) format('woff2') }
+		* { box-sizing: border-box }
+		body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.65 "Instrument Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased }
+		main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.4rem 4rem }
+		h1 { font: 400 clamp(2.2rem, 6vw, 3.4rem)/1.05 "Young Serif", Georgia, serif; margin: 0 0 1rem; letter-spacing: -.01em }
+		h2 { font: 600 .72rem/1 "Instrument Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--sec); margin: 2.2rem 0 .7rem }
+		p, ul { margin: 0 0 1rem }
+		ul { padding-left: 1.2rem }
+		li { margin: .3rem 0 }
+		a { color: var(--acc) }
+		:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px }
+		.back { font-size: .9rem; margin-bottom: 2rem; display: inline-block }
+		.upd { color: var(--sec); font-size: .9rem }
+	</style>
+</head>
+
+<body>
+	<main>
+		<a class="back" href="/">&larr; rickyhuang.com</a>
+		<h1>Hermes</h1>
+		<p>Hermes is a personal assistant that I built for my own use. It runs on a private server that I control and
+			helps me manage my own Gmail inbox and Google Calendar.</p>
+
+		<h2>What it does</h2>
+		<ul>
+			<li>Reads my email and summarizes what needs attention, so I can triage my inbox faster.</li>
+			<li>Applies labels and archives mail, following rules I set.</li>
+			<li>Prepares draft replies for me to review. It does not send email.</li>
+			<li>Reads my calendar and helps me plan around what is on it.</li>
+		</ul>
+
+		<h2>Who it is for</h2>
+		<p>Hermes is not a public product. It has one user: me. It connects only to my own Google account and is not
+			offered to anyone else.</p>
+
+		<h2>Google account access</h2>
+		<p>Hermes asks for access to Gmail and Google Calendar through Google sign-in. Details on exactly what is
+			accessed and how it is handled are in the <a href="/hermes/privacy/">privacy policy</a>.</p>
+
+		<h2>Contact</h2>
+		<p><a href="mailto:rky@rickyhuang.com">rky@rickyhuang.com</a></p>
+	</main>
+</body>
+
+</html>

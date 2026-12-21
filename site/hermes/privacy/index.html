@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Hermes privacy policy · Ricky Huang</title>
+	<meta name="description" content="Privacy policy for Hermes, a personal Gmail and Calendar assistant.">
+	<link rel="canonical" href="https://rickyhuang.com/hermes/privacy/">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+	<meta name="theme-color" content="#2E3B21">
+	<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/young-serif-400.woff2">
+	<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/instrument-sans-400.woff2">
+	<style>
+		:root { --bg: #E7E7D3; --ink: #26301E; --sec: #7E8A52; --acc: #BF4F2D; --deep: #2E3B21; color-scheme: light }
+		@font-face { font-family: 'Young Serif'; font-weight: 400; font-display: swap; src: url(/assets/fonts/young-serif-400.woff2) format('woff2') }
+		@font-face { font-family: 'Instrument Sans'; font-weight: 400; font-display: swap; src: url(/assets/fonts/instrument-sans-400.woff2) format('woff2') }
+		@font-face { font-family: 'Instrument Sans'; font-weight: 600; font-display: swap; src: url(/assets/fonts/instrument-sans-600.woff2) format('woff2') }
+		* { box-sizing: border-box }
+		body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.65 "Instrument Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased }
+		main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.4rem 4rem }
+		h1 { font: 400 clamp(2.2rem, 6vw, 3.4rem)/1.05 "Young Serif", Georgia, serif; margin: 0 0 1rem; letter-spacing: -.01em }
+		h2 { font: 600 .72rem/1 "Instrument Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--sec); margin: 2.2rem 0 .7rem }
+		p, ul { margin: 0 0 1rem }
+		ul { padding-left: 1.2rem }
+		li { margin: .3rem 0 }
+		a { color: var(--acc) }
+		:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px }
+		.back { font-size: .9rem; margin-bottom: 2rem; display: inline-block }
+		.upd { color: var(--sec); font-size: .9rem }
+	</style>
+</head>
+
+<body>
+	<main>
+		<a class="back" href="/hermes/">&larr; Hermes</a>
+		<h1>Hermes privacy policy</h1>
+		<p class="upd">Last updated December 20, 2026</p>
+
+		<p>Hermes is a personal assistant built and operated by Ricky Huang for his own use. It has a single user, the
+			person who operates it. This policy explains what Google data it accesses and how that data is handled.</p>
+
+		<h2>Data Hermes accesses</h2>
+		<p>When I sign in with Google, Hermes requests these permissions on my own account:</p>
+		<ul>
+			<li><strong>Gmail</strong> (read and modify mail): to read messages, apply labels, archive, and create
+				drafts. Hermes does not send email.</li>
+			<li><strong>Gmail settings</strong> (basic): to create and manage labels and filters.</li>
+			<li><strong>Google Calendar</strong>: to read and manage events on my calendars.</li>
+			<li><strong>Email address and basic profile</strong>: to identify which account is signed in.</li>
+		</ul>
+
+		<h2>How the data is used</h2>
+		<p>The data is used only to provide the assistant features described on the <a href="/hermes/">Hermes
+				page</a>, for the one account that granted access: summarizing and triaging mail, labeling and archiving,
+			drafting replies, and working with my calendar. It is not used for advertising, profiling, or any other
+			purpose.</p>
+
+		<h2>Storage and sharing</h2>
+		<ul>
+			<li>Sign-in tokens are stored on a private server that I control, in files readable only by my user
+				account. Hermes does not keep a separate database or copy of my email.</li>
+			<li>Google data is not sold, shared with, or disclosed to anyone else.</li>
+			<li>To produce summaries and drafts, the text of the relevant emails and events is sent to a third-party AI
+				model provider through its API, solely to generate the response I asked for. It is not shared for any
+				other reason.</li>
+			<li>No person other than me reads the data, except where required by law.</li>
+		</ul>
+
+		<h2>Google API Services User Data Policy</h2>
+		<p>Hermes's use and transfer of information received from Google APIs adheres to the
+			<a href="https://developers.google.com/terms/api-services-user-data-policy#additional_requirements_for_specific_api_scopes">Google
+				API Services User Data Policy</a>, including the Limited Use requirements. Data from Google APIs is not
+			used to develop, improve, or train generalized AI or machine learning models.</p>
+
+		<h2>Retention and deletion</h2>
+		<p>Hermes keeps Google data only as long as needed to carry out a task. Sign-in access can be removed at any
+			time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, and I can
+			delete the stored tokens from the server to end Hermes's access immediately.</p>
+
+		<h2>Changes</h2>
+		<p>If this policy changes, the date above will be updated.</p>
+
+		<h2>Contact</h2>
+		<p>Questions: <a href="mailto:rky@rickyhuang.com">rky@rickyhuang.com</a></p>
+	</main>
+</body>
+
+</html>
